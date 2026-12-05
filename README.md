@@ -13,7 +13,7 @@ Tenrai Calls for Conventions (TCCs) define optional formats and interfaces for i
 | [TCC-0007 Mining protocol V1](tcc-0007.md) | Mining | Final |
 | [TCC-0008 Mining protocol V2](tcc-0008.md) | Mining | Final |
 | [TCC-0009 Messenger](tcc-0009.md) | Messaging | Final |
-| [Private accounts and prover inputs (TSP-2)](tcc-draft-private-accounts.md) | Wallet | Draft |
+| [TCC-0010 Private accounts and prover inputs (TSP-2)](tcc-0010.md) | Wallet | Final |
 
 [Definitions](definitions.md) specifies shared notation, address formats, amounts, domain hashing and safe text. Test vectors are maintained in `tenrai-test-vectors`.
 
